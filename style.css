@@ -1,0 +1,144 @@
+/* Reset some default styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body and font styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f8ff; /* very light sky blue */
+  color: #1a1a1a;
+  line-height: 1.6;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Navigation styling */
+nav {
+  background-color: #007acc;
+  padding: 15px 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background-color: #005f99;
+}
+
+/* Container box with 3D sky blue effect + edge shadow */
+.container {
+  background: #87ceeb; /* Sky blue */
+  border-radius: 12px;
+  padding: 30px 40px;
+  max-width: 900px;
+  margin: 0 auto 60px auto;
+  color: #1a1a1a;
+  transition: box-shadow 0.3s ease;
+
+  /* 3D shadows */
+  box-shadow: 
+    5px 5px 15px rgba(0, 0, 0, 0.3),   /* dark shadow bottom right */
+    -5px -5px 15px rgba(255, 255, 255, 0.7), /* light highlight top left */
+    0 0 15px 5px rgba(0, 123, 204, 0.3); /* subtle blue glow around edges */
+}
+
+/* Hover effect on container */
+.container:hover {
+  box-shadow: 
+    8px 8px 20px rgba(0, 0, 0, 0.35),
+    -8px -8px 20px rgba(255, 255, 255, 0.8),
+    0 0 20px 7px rgba(0, 123, 204, 0.5);
+}
+
+/* Headings styling */
+.container h1 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  color: #003366; /* Dark blue */
+  text-align: center;
+}
+
+.container h2 {
+  font-size: 1.6rem;
+  margin-bottom: 18px;
+  color: #003366;
+  border-bottom: 2px solid #005f99;
+  padding-bottom: 6px;
+}
+
+/* Paragraphs */
+.container p {
+  margin-bottom: 18px;
+  font-size: 1.1rem;
+}
+
+/* Lists styling */
+.container ul {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+.container ul li {
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+/* Strong emphasis */
+.container strong {
+  color: #004080;
+}
+
+/* Smaller headings inside resources */
+.container h3 {
+  font-size: 1.3rem;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #005f99;
+  border-bottom: 1.5px solid #87ceeb;
+  padding-bottom: 4px;
+}
+
+/* Links styling if any */
+a {
+  color: #004080;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #00264d;
+  text-decoration: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .container {
+    padding: 20px 25px;
+    max-width: 95%;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
